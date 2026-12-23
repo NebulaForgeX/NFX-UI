@@ -25,7 +25,7 @@ import "nfx-ui/themes/fonts";
 
 List invalidation is not in this library. The host uses its own `@/events/invalidate` (`invalidateEventEmitter` + `useInvalidateInv`). Inside the library, use `authEventEmitter` and `queryEventEmitter`. A page does not call `useQueryClient().invalidateQueries`.
 
-There is no `nfx-ui/layouts`, `LayoutFrame`, `PageFrame`, or `ModalProvider`. `nfx-ui/elements` is an empty `export {}`. `nfx-ui/icons` resolves to `src/animations`. The shell is the host's own Sidebar plus the peer `@radix-ui/themes`. Dialogs are Radix `Dialog`, mounted by each host's own `ModalProvider`.
+There is no `nfx-ui/layouts`, `LayoutFrame`, `PageFrame`, or `ModalProvider`. `nfx-ui/elements` is an empty `export {}`. There is no `nfx-ui/icons`; icons come from `pulsoicon-react`. The shell is the host's own Sidebar plus the peer `@radix-ui/themes`. Dialogs are Radix `Dialog`, mounted by each host's own `ModalProvider`.
 
 Other subpaths: `apis`, `apis/repositories` (hooks and DataProvider only), `config`, `constants`, `enums`, `events`, `languages`, `schemas`, `stores`, `themes`, `types`, `utils`.
 

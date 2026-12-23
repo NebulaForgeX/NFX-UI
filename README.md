@@ -25,7 +25,7 @@ import "nfx-ui/themes/fonts";
 
 列表失效不在这个库里。宿主用自己的 `@/events/invalidate`（`invalidateEventEmitter` + `useInvalidateInv`）。库内是 `authEventEmitter` 和 `queryEventEmitter`。页面不要直接 `useQueryClient().invalidateQueries`。
 
-没有 `nfx-ui/layouts`、`LayoutFrame`、`PageFrame`、`ModalProvider`。`nfx-ui/elements` 是空的 `export {}`。`nfx-ui/icons` 实际指向 `src/animations`。壳层用宿主自己的 Sidebar，加上对等依赖 `@radix-ui/themes`。弹层用 Radix `Dialog`，挂在各仓自己的 `ModalProvider` 上。
+没有 `nfx-ui/layouts`、`LayoutFrame`、`PageFrame`、`ModalProvider`。`nfx-ui/elements` 是空的 `export {}`。没有 `nfx-ui/icons`，图标统一用 `pulsoicon-react`。壳层用宿主自己的 Sidebar，加上对等依赖 `@radix-ui/themes`。弹层用 Radix `Dialog`，挂在各仓自己的 `ModalProvider` 上。
 
 其它子路径：`apis`、`apis/repositories`（只给 hooks 和 DataProvider）、`config`、`constants`、`enums`、`events`、`languages`、`schemas`、`stores`、`themes`、`types`、`utils`。
 
